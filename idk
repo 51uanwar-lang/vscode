@@ -1,0 +1,5 @@
+num=input("guess the number im thinking of between 1 and 10 ")
+pronum= int(num) 
+pronum= pronum+1
+pronum= str(pronum)
+print("haha you're wrong, your answer was  {num} and the actual answer was {pronum}!")
